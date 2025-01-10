@@ -51,7 +51,7 @@ namespace FyyAssembly.File
         /// <param name="isCover">是否覆盖文件：true-是；false-否</param>
         /// <param name="isCompletePath">是否返回完整路径：true-是（返回带http或https的地址）；false-否（返回ObjectName）</param>
         /// <param name="ext">新的文件名后缀</param>
-        public async Task<(string, string)> UploadFileStreamToOSS(Stream stream, string oldFileName, bool isCover = true, bool isCompletePath = true, string? ext = null)
+        public async Task<(string, string)> UploadFileStreamToOSS(Stream stream, string ext = null, bool isCover = false, string oldFileName = "", bool isCompletePath = true)
         {
             //扩展：可增加文件流大小校验
             if (stream == null)
