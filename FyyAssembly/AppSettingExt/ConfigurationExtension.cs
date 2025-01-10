@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.Configuration;
 
-namespace FyyAssembly.AppSetting
+namespace FyyAssembly.AppSettingExt
 {
     /// <summary>
     /// appsettings.json配置操作类

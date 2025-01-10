@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace FyyAssembly.File
+namespace FyyAssembly.FileExt
 {
     /// <summary>
     /// OSS的配置

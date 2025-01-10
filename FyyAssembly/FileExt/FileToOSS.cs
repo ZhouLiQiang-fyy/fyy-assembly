@@ -1,6 +1,6 @@
 ﻿using Aliyun.OSS;
 
-namespace FyyAssembly.File
+namespace FyyAssembly.FileExt
 {
     public class FileToOSS
     {

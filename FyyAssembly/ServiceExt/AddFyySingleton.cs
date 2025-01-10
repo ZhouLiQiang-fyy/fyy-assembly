@@ -1,8 +1,8 @@
-﻿using FyyAssembly.AppSetting;
+﻿using FyyAssembly.AppSettingExt;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace FyyAssembly.Service
+namespace FyyAssembly.ServiceExt
 {
     /// <summary>
     /// 注册单例

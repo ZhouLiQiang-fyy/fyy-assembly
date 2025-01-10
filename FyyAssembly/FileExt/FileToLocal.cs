@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace FyyAssembly.File
+﻿namespace FyyAssembly.FileExt
 {
     public static class FileToLocal
     {
@@ -80,7 +74,7 @@ namespace FyyAssembly.File
         /// <returns></returns>
         public static bool DoseFileExist(string rootPath, string filePath)
         {
-            return System.IO.File.Exists(Path.Combine(rootPath, filePath));
+            return File.Exists(Path.Combine(rootPath, filePath));
         }
 
         /// <summary>
@@ -90,7 +84,7 @@ namespace FyyAssembly.File
         /// <param name="filePath">文件相对路径</param>
         public static void DeleteFile(string rootPath, string filePath)
         {
-            System.IO.File.Delete(Path.Combine(rootPath, filePath));
+            File.Delete(Path.Combine(rootPath, filePath));
         }
 
         /// <summary>
@@ -116,7 +110,7 @@ namespace FyyAssembly.File
         {
             string path = Path.Combine(rootPath, filePath);
 
-            return System.IO.File.OpenRead(path);
+            return File.OpenRead(path);
         }
     }
 }
