@@ -13,7 +13,7 @@
         /// <param name="oldFileName">旧文件名</param>
         /// <returns></returns>
         /// <exception cref="ArgumentNullException"></exception>
-        public static async Task<(string, string)> UploadFileStreamToLocal(Stream stream, string rootPath, string ext = null, string folder = "", bool isCover = false, string oldFileName = "")
+        public static async Task<(string, string)> UploadFileStreamToLocal(Stream stream, string rootPath, string ext = "", string folder = "", bool isCover = false, string oldFileName = "")
         {
             if (stream == null)
             {
@@ -29,7 +29,7 @@
             }
 
             //扩展：可增加文件名后缀校验、过滤
-            ext = ext ?? Path.GetExtension(oldFileName);
+            ext = string.IsNullOrWhiteSpace(ext) ? Path.GetExtension(oldFileName) : ext;
             if (string.IsNullOrWhiteSpace(ext))
             {
                 throw new ArgumentNullException("文件名后缀为空！");
