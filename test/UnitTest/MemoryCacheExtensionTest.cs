@@ -3,7 +3,7 @@
 namespace UnitTest
 {
     [TestClass]
-    public sealed class MemoryCacheExtTest
+    public sealed class MemoryCacheExtensionTest
     {
         [TestMethod]
         public void GetCacheTest_1()
