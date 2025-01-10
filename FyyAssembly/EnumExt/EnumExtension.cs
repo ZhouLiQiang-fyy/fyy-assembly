@@ -3,6 +3,9 @@ using System.Reflection;
 
 namespace FyyAssembly.EnumExt
 {
+    /// <summary>
+    /// 枚举操作扩展类
+    /// </summary>
     public static class EnumExtension
     {
         /// <summary>

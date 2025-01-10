@@ -2,6 +2,9 @@
 
 namespace FyyAssembly.FileExt
 {
+    /// <summary>
+    /// OSS文件帮助类
+    /// </summary>
     public class FileToOSS
     {
         private OssSettings ossSettings = new OssSettings();

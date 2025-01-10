@@ -1,5 +1,8 @@
 ﻿namespace FyyAssembly.FileExt
 {
+    /// <summary>
+    /// 本地文件帮助类
+    /// </summary>
     public static class FileToLocal
     {
         /// <summary>
