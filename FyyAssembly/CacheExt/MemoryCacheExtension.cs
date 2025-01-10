@@ -19,12 +19,12 @@ namespace FyyAssembly.CacheExt
         }
 
         /// <summary>
-        /// 获取缓存
+        /// 获取缓存，返回特定类型
         /// </summary>
         /// <typeparam name="T"></typeparam>
         /// <param name="key"></param>
         /// <returns></returns>
-        public static T GetCache<T>(string key) where T : class
+        public static T GetCache<T>(string key)
         {
             if (key == null)
                 throw new ArgumentNullException(nameof(key));
@@ -39,7 +39,7 @@ namespace FyyAssembly.CacheExt
         /// <returns></returns>
         public static object GetCache(string key)
         {
-            return Cache.Get<object>(key);
+            return Cache.Get(key);
         }
 
         /// <summary>
@@ -89,7 +89,7 @@ namespace FyyAssembly.CacheExt
         /// 删除缓存
         /// </summary>
         /// <param name="key">key</param>
-        public static void Remove(string key)
+        public static void RemoveCache(string key)
         {
             Cache.Remove(key);
         }
@@ -99,7 +99,7 @@ namespace FyyAssembly.CacheExt
         /// </summary>
         /// <param name="key">缓存Key</param>
         /// <returns></returns>
-        public static bool Exists(string key)
+        public static bool ExistCache(string key)
         {
             if (key == null)
                 throw new ArgumentNullException(nameof(key));
@@ -115,9 +115,8 @@ namespace FyyAssembly.CacheExt
         {
             const BindingFlags flags = BindingFlags.Instance | BindingFlags.NonPublic;
 
-            //.net7需要这样写 
             var coherentState = Cache.GetType().GetField("_coherentState", flags).GetValue(Cache);
-            var entries = coherentState.GetType().GetField("_entries", flags).GetValue(coherentState);
+            var entries = coherentState.GetType().GetField("_stringEntries", flags).GetValue(coherentState);
 
             var keys = new List<string>();
             if (entries is not IDictionary cacheItems) return keys;
