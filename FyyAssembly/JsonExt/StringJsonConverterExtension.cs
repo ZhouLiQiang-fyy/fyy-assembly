@@ -10,9 +10,9 @@ namespace FyyAssembly.JsonExt
     /// Json任何类型读取到字符串属性
     /// 因为 System.Text.Json 必须严格遵守类型一致，当非字符串读取到字符属性时报错：
     /// The JSON value could not be converted to System.String.
-    /// 在MVC中的用法：builder.Services.AddMvc().AddJsonOptions(options => { options.JsonSerializerOptions.Converters.Add(new StringConverterExtension()); })
+    /// 在MVC中的用法：builder.Services.AddMvc().AddJsonOptions(options => { options.JsonSerializerOptions.Converters.Add(new StringJsonConverterExtension()); })
     /// </summary>
-    public class StringConverterExtension : JsonConverter<string>
+    public class StringJsonConverterExtension : JsonConverter<string>
     {
         public override string Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
         {

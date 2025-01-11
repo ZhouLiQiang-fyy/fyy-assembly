@@ -1,12 +1,12 @@
-﻿using static FyyAssembly.JsonExt.JsonConverterExtension;
+﻿using static FyyAssembly.JsonExt.DateTimeJsonConverterExtension;
 
 namespace UnitTest.JsonTest
 {
     /// <summary>
-    /// JsonConverterExtension类的单元测试
+    /// DateTimeJsonConverterExtension类的单元测试
     /// </summary>
     [TestClass]
-    public class JsonConverterExtensionTest
+    public class DateTimeJsonConverterExtensionTest
     {
         [TestMethod]
         public void DateTimeNullConverterTest()

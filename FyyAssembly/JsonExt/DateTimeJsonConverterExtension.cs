@@ -5,10 +5,11 @@ using FyyAssembly.DateTimeExt;
 namespace FyyAssembly.JsonExt
 {
     /// <summary>
-    /// JsonConverter扩展，比如在MVC中用于：builder.Services.AddMvc.AddJsonOptions((options => { options.JsonSerializerOptions.Converters.Add(new JsonConverterExtension.DateTimeConverter()); })
+    /// JsonConverter中DataTime转换扩展
+    /// 在MVC中的用法：builder.Services.AddMvc.AddJsonOptions((options => { options.JsonSerializerOptions.Converters.Add(new DateTimeJsonConverterExtension.DateTimeNullConverter()); })
     /// DateTime默认转为"yyyy-MM-dd HH:mm:ss"格式
     /// </summary>
-    public class JsonConverterExtension
+    public class DateTimeJsonConverterExtension
     {
         /// <summary>
         /// 处理DateTime?的情况
