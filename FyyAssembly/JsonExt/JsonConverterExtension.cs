@@ -5,7 +5,7 @@ using FyyAssembly.DateTimeExt;
 namespace FyyAssembly.JsonExt
 {
     /// <summary>
-    /// JsonConverter扩展，比如在MVC中用于：builder.Services.AddMvc.AddJsonOptions((options => { options.JsonSerializerOptions.Converters.Add(new JsonConverterUtil.DateTimeConverter()); })
+    /// JsonConverter扩展，比如在MVC中用于：builder.Services.AddMvc.AddJsonOptions((options => { options.JsonSerializerOptions.Converters.Add(new JsonConverterExtension.DateTimeConverter()); })
     /// DateTime默认转为"yyyy-MM-dd HH:mm:ss"格式
     /// </summary>
     public class JsonConverterExtension
