@@ -1,7 +1,10 @@
 ﻿using FyyAssembly.CacheExt;
 
-namespace UnitTest
+namespace UnitTest.CacheTest
 {
+    /// <summary>
+    /// MemoryCacheExtension类的单元测试
+    /// </summary>
     [TestClass]
     public sealed class MemoryCacheExtensionTest
     {
@@ -75,8 +78,6 @@ namespace UnitTest
             MemoryCacheExtension.SetCache("key9", 9);
 
             List<string> keyList = MemoryCacheExtension.GetCacheKeys();
-
-            int i = 0;
         }
     }
 }
