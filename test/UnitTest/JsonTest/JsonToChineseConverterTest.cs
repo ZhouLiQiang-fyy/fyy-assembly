@@ -27,8 +27,6 @@ namespace UnitTest.JsonTest
             {
                 Converters = new List<JsonConverter>() { new JsonToChineseConverter<TestModel>(kvDic) },
             });
-
-            int i = 0;
         }
 
         private class TestModel()
