@@ -300,6 +300,11 @@ namespace FyyAssembly.DataConverterExt
         {
             try
             {
+                if (obj == null)
+                {
+                    return null;
+                }
+
                 var list = obj as IEnumerable<T>;
                 if (list != null)
                 {
