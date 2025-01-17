@@ -73,8 +73,11 @@ namespace FyyAssembly.JsonExt
                     fieldName = nameAttribute.FieldName;
                 }
 
+                //需校验字典中key是否存在，不然会报错
+                bool keyExist = KvDic.ContainsKey(property.Name);
+
                 //字段为List<int>类型时，将int转为对应的对应的中文
-                if (property.PropertyType == typeof(List<int>))
+                if (property.PropertyType == typeof(List<int>) && keyExist)
                 {
                     var kv = KvDic[property.Name];
                     if (kv != null && kv.Count > 0)
@@ -83,7 +86,7 @@ namespace FyyAssembly.JsonExt
                         fieldValue = kv.Where(d => fv.Contains(d.Key)).Select(d => d.Value).ToList();
                     }
                 }
-                else if (property.PropertyType == typeof(int) && nameAttribute != null && nameAttribute.IsEnum == true)
+                else if (property.PropertyType == typeof(int) && nameAttribute != null && nameAttribute.IsEnum == true && keyExist)
                 {
                     var kv = KvDic[property.Name];
                     if (kv != null && kv.Count > 0)
